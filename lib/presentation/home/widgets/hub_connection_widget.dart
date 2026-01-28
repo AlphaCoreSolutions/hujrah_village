@@ -438,7 +438,7 @@ class _HubConnectionWidgetState extends ConsumerState<HubConnectionWidget>
       child: Padding(
         padding: const EdgeInsets.all(2.0),
         child: ClipOval(
-          child: Image.asset('assets/Hujrah-village.jpeg', fit: BoxFit.cover),
+          child: Image.asset('assets/logo-placeholder.jpg', fit: BoxFit.cover),
         ),
       ),
     );

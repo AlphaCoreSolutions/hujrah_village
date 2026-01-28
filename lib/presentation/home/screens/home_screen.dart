@@ -125,7 +125,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
                 child: Opacity(
                   opacity: 0.10,
                   child: Image.asset(
-                    'assets/Hujrah-village.jpeg',
+                    'assets/logo-placeholder.jpg',
                     width: 400,
                     height: 400,
                   ),
@@ -295,7 +295,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
       backgroundColor: const Color(0xFFF2F2F7),
       appBar: AppBar(
         title: const Text(
-          "Hujrah Village",
+          "Village Super App",
           style: TextStyle(
             color: AppColors.darkBlue,
             fontWeight: FontWeight.bold,

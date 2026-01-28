@@ -70,6 +70,7 @@ flutter:
   assets:
     - assets/Hujrah-village.jpeg
     - assets/pattern_texture.jpeg
+    - assets/logo-placeholder.jpg
     - shorebird.yaml
 
   # An image asset can refer to one or more resolution-specific "variants", see

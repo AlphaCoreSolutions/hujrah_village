@@ -79,7 +79,7 @@ class MockFoodRepository {
     ),
     Promo(
       id: 'p3',
-      code: 'HUJRAH10',
+      code: 'VILLAGE10',
       title: 'Village Special',
       subtitle: '10% OFF Everything',
       imageUrl:
@@ -94,7 +94,7 @@ class MockFoodRepository {
   final List<Vendor> allVendors = [
     Vendor(
       id: 'v1',
-      name: 'Sufra Al Hujrah',
+      name: 'Sufra Al Village',
       imageUrl:
           'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80',
       cuisine: 'Traditional',
@@ -118,7 +118,7 @@ class MockFoodRepository {
       id: 'v3',
       name: 'Beit Al-Sitti',
       imageUrl:
-          'https://images.unsplash.com/photo-1541518763669-27fefd477448?auto=format&fit=crop&w=800&q=80',
+          'https://images.unsplash.com/photo-1734772192785-2986a99ce40f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       cuisine: 'Home Cooking',
       location: Section.A,
       rating: 4.8,
@@ -129,7 +129,7 @@ class MockFoodRepository {
       id: 'v4',
       name: 'Al-Quds Falafel',
       imageUrl:
-          'https://images.unsplash.com/photo-1593001872095-7d5b3868dc19?auto=format&fit=crop&w=800&q=80',
+          'https://plus.unsplash.com/premium_photo-1668618295652-4dab74ecd966?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWlkZGxlJTIwZWFzdCUyMGZvb2R8ZW58MHwwfDB8fHww',
       cuisine: 'Street Food',
       location: Section.A,
       rating: 4.6,
@@ -140,7 +140,7 @@ class MockFoodRepository {
       id: 'v5',
       name: 'Chai & Nena',
       imageUrl:
-          'https://images.unsplash.com/photo-1596710629135-239bd0b32938?auto=format&fit=crop&w=800&q=80',
+          'https://plus.unsplash.com/premium_photo-1674406481284-43eba097a291?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       cuisine: 'Traditional Cafe',
       location: Section.A,
       rating: 4.5,
@@ -185,7 +185,7 @@ class MockFoodRepository {
       id: 'v9',
       name: 'Crumbs & Butter',
       imageUrl:
-          'https://images.unsplash.com/photo-1555507036-ab1f40388085?auto=format&fit=crop&w=800&q=80',
+          'https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       cuisine: 'Bakery',
       location: Section.B,
       rating: 4.7,
@@ -194,7 +194,7 @@ class MockFoodRepository {
     ),
     Vendor(
       id: 'v10',
-      name: 'Hujrah Gelato',
+      name: 'Village Gelato',
       imageUrl:
           'https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=800&q=80',
       cuisine: 'Ice Cream',

@@ -272,7 +272,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                                     ],
                                   ),
                                   child: Image.asset(
-                                    'assets/Hujrah-village.jpeg',
+                                    'assets/logo-placeholder.jpg',
                                   ),
                                 ),
                               ),
@@ -298,7 +298,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                         child: Column(
                           children: [
                             const Text(
-                              "HUJRAH",
+                              "Company",
                               style: TextStyle(
                                 fontFamily: 'Open Sans',
                                 fontSize: 38,
@@ -318,7 +318,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                                 ),
                                 const SizedBox(width: 10),
                                 const Text(
-                                  "VILLAGE",
+                                  "NAME",
                                   style: TextStyle(
                                     fontSize: 16,
                                     color: Colors.white70,

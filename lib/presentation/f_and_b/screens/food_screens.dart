@@ -311,11 +311,12 @@ class _FoodHomeScreenState extends ConsumerState<FoodHomeScreen> {
                   iconTheme: const IconThemeData(color: Colors.white),
                   flexibleSpace: FlexibleSpaceBar(
                     titlePadding: const EdgeInsetsDirectional.only(
-                      start: 60,
+                      //start: 60, (This one looks better with an actual Name)
+                      start: 50,
                       bottom: 16,
                     ),
                     title: const Text(
-                      "Taste of Hujrah",
+                      "Taste of The Village",
                       style: TextStyle(
                         color: Colors.white,
                         fontWeight: FontWeight.w900,
