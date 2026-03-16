@@ -1,4 +1,4 @@
-# hujrah_village
+# village_app
 
 A new Flutter project.
 
